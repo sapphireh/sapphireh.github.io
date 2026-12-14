@@ -1,14 +1,17 @@
 # Yujie Hou — Academic Homepage
 
-An English-only academic homepage for **Yujie Hou**, designed for the GitHub account **sapphireh**. The page has a fixed white background and a restrained green accent.
+An English-only academic homepage for **Yujie Hou**, designed for the GitHub account **sapphireh**. The homepage uses a blue and violet gradient, a halftone pattern and a small borderless portrait. The CV keeps its separate print layout.
 
 ## Files
 
 - `index.html`: profile, interests, news, publications, education, experience, honors and awards, and research repositories.
 - `cv.html`: printable CV with the same confirmed personal details.
 - `styles.css`: responsive screen and print styles.
-- `script.js`: BibTeX copying and the CV print action. Core content and native expandable summaries also work without JavaScript.
-- `assets/favicon.svg`: initials-based favicon.
+- `script.js`: Menu controls, section navigation, BibTeX copying and the CV print action. The navigation links, research summaries and citations remain accessible without JavaScript.
+- `assets/favicon.svg`: the three stripes from the profile heading.
+- `assets/halftone.svg` provides the decorative dots behind the portrait.
+- `assets/fonts/` contains Space Grotesk and its SIL Open Font License.
+- `assets/lucide-LICENSE.txt` contains the license notices for the inline Lucide icons.
 - `assets/papers/`: original paper figures, with sources and figure numbers documented in `SOURCES.md`; thumbnails link to the full-size images.
 - `assets/yujie-hou.jpg`: the owner-selected profile photograph; display framing is controlled by CSS.
 - `.nojekyll`: serves the site as static files on GitHub Pages.
@@ -18,10 +21,10 @@ There are no build dependencies, analytics, tracking scripts, remote fonts, or A
 
 ## Preview locally
 
-Open `index.html` directly, or serve this folder:
+Open `index.html` directly or serve this folder with Python 3.
 
 ```sh
-python -m http.server 8432 --bind 127.0.0.1
+python3 -m http.server 8432 --bind 127.0.0.1
 ```
 
 Then visit `http://127.0.0.1:8432/`. The clipboard API works on localhost or HTTPS. When unavailable, the site selects the citation for manual copying.

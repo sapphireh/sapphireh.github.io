@@ -7,7 +7,7 @@ Content last updated on **2026-11-04**.
 - Display name: Yujie Hou.
 - Profile photograph: supplied and selected by the owner on 2026-10-31; stored as assets/yujie-hou.jpg. The original image is preserved, with the displayed framing set in CSS.
 - GitHub: https://github.com/sapphireh.
-- English-only interface and white page background.
+- English-only interface. On 2026-12-14 the owner approved the blue and violet homepage layout with a borderless portrait and no initials in the navigation.
 - Research interests: LLM reasoning, LLM evaluation, AI4Edu.
 - 2024–present: Ph.D. studies in Computer Science, Beijing Normal University.
 - 2023–2024: Algorithm Engineer, Qiyuan National Laboratory.

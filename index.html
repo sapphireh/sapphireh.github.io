@@ -11,60 +11,89 @@
   <meta property="og:title" content="Yujie Hou">
   <meta property="og:description" content="Ph.D. student at Beijing Normal University · LLM Reasoning · LLM Evaluation · AI4Edu">
   <meta property="og:url" content="https://sapphireh.github.io/">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#eff5ff">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Yujie Hou","url":"https://sapphireh.github.io/","sameAs":["https://github.com/sapphireh","https://aclanthology.org/people/yujie-hou/"],"affiliation":{"@type":"CollegeOrUniversity","name":"Beijing Normal University"},"knowsAbout":["LLM Reasoning","LLM Evaluation","AI for Education"]}</script>
 </head>
-<body>
+<body class="home">
+  <svg class="icon-library" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="icon-external" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></symbol>
+      <symbol id="icon-document" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M12 18v-6" /><path d="m9 15 3 3 3-3" /></symbol>
+      <symbol id="icon-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></symbol>
+      <symbol id="icon-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5V19A9 3 0 0 0 21 19V5" /><path d="M3 12A9 3 0 0 0 21 12" /></symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+    </defs>
+  </svg>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="wordmark" href="#about" aria-label="Yujie Hou, home">YH<span>.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
+    <nav class="wrap navigation" aria-label="Main navigation">
+      <button type="button" class="menu-toggle" aria-label="Menu" aria-controls="nav-links" aria-expanded="false" hidden>
+        <svg class="icon" width="21" height="21" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon close-icon" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about" aria-current="location">About</a>
         <a href="#publications">Publications</a>
         <a href="#background">Background</a>
         <a href="#honors">Honors</a>
         <a href="#projects">Code</a>
-        <a href="cv.html">CV <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
+      </div>
+      <a class="nav-cv" href="cv.html">CV<svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-external"/></svg></a>
+    </nav>
   </header>
 
   <main id="main" class="wrap">
-    <section id="about" class="hero" aria-labelledby="name">
-      <div class="hero-copy">
-        <p class="eyebrow">Reasoning · Evaluation · Education</p>
-        <h1 id="name">Yujie Hou<span class="name-dot">.</span></h1>
-        <p class="affiliation">Ph.D. Student in Computer Science<br><a href="https://www.bnu.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing Normal University</a> <span class="since">· Since 2024</span></p>
-        <p class="bio">My research focuses on <strong>LLM reasoning</strong>, <strong>LLM evaluation</strong>, and <strong>AI for education</strong>.</p>
-        <p class="bio secondary-bio">I study how language models solve problems, how to evaluate their capabilities, and how to make their reasoning more robust. My recent work explores mathematical reasoning and evaluation beyond final-answer accuracy.</p>
-        <div class="socials" aria-label="Profile links">
-          <a href="https://github.com/sapphireh" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          <a href="https://aclanthology.org/people/yujie-hou/" target="_blank" rel="noopener noreferrer">ACL Anthology <span aria-hidden="true">↗</span></a>
-          <a href="cv.html">View CV <span aria-hidden="true">↗</span></a>
+    <div class="opening">
+      <div class="hero-art" aria-hidden="true"></div>
+      <section id="about" class="hero" aria-labelledby="name">
+        <div class="hero-copy">
+          <p class="eyebrow">Reasoning · Evaluation · Education</p>
+          <h1 id="name">Yujie Hou<span class="name-dot">.</span></h1>
+          <p class="affiliation">Ph.D. Student in Computer Science<br><a href="https://www.bnu.edu.cn/" target="_blank" rel="noopener noreferrer">Beijing Normal University</a> <span class="since"><span aria-hidden="true">· </span>Since 2024</span></p>
+          <p class="bio">My research focuses on <strong>LLM reasoning</strong>, <strong>LLM evaluation</strong>, and <strong>AI for education</strong>.</p>
+          <p class="bio secondary-bio">I study how language models solve problems, how to evaluate their capabilities, and how to make their reasoning more robust. My recent work explores mathematical reasoning and evaluation beyond final-answer accuracy.</p>
+          <div class="socials" aria-label="Profile links">
+            <a href="https://github.com/sapphireh" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15 0-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.014 8.014 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub<svg class="icon" width="13" height="13" aria-hidden="true"><use href="#icon-external"/></svg></a>
+            <a href="https://aclanthology.org/people/yujie-hou/" target="_blank" rel="noopener noreferrer"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-book"/></svg>ACL Anthology<svg class="icon" width="13" height="13" aria-hidden="true"><use href="#icon-external"/></svg></a>
+            <a href="cv.html"><svg class="icon" width="17" height="17" aria-hidden="true"><use href="#icon-document"/></svg>View CV<svg class="icon" width="13" height="13" aria-hidden="true"><use href="#icon-external"/></svg></a>
+          </div>
         </div>
+        <a class="profile-mark" href="https://github.com/sapphireh" target="_blank" rel="noopener noreferrer" aria-label="Visit Yujie Hou's GitHub profile">
+          <img class="profile-photo" src="assets/yujie-hou.jpg" width="3143" height="3433" alt="Portrait of Yujie Hou" fetchpriority="high" decoding="async">
+        </a>
+      </section>
+      <div class="research-interests" aria-label="Research interests">
+        <span class="small-label">RESEARCH INTERESTS</span>
+        <ul>
+          <li>LLM Reasoning</li>
+          <li>LLM Evaluation</li>
+          <li>AI4Edu</li>
+        </ul>
       </div>
-      <a class="profile-mark" href="https://github.com/sapphireh" target="_blank" rel="noopener noreferrer" aria-label="Visit Yujie Hou's GitHub profile">
-        <img class="profile-photo" src="assets/yujie-hou.jpg" width="3143" height="3433" alt="Portrait of Yujie Hou" fetchpriority="high" decoding="async">
-      </a>
-    </section>
-    <div class="research-interests" aria-label="Research interests"><span class="small-label">RESEARCH INTERESTS</span><ul><li>LLM Reasoning</li><li>LLM Evaluation</li><li>AI4Edu</li></ul></div>
+    </div>
 
     <section class="content-section news-section" aria-labelledby="news-title">
       <div class="section-heading"><h2 id="news-title">News</h2><span class="section-aside">Recent research</span></div>
       <ul class="news-list">
         <li><time datetime="2026-10">Oct 2026</time><p><a href="https://aclanthology.org/2026.emnlp-main.392/" target="_blank" rel="noopener noreferrer">EDA</a> at <strong>EMNLP 2026</strong> — an oral presentation on improving LLM reasoning robustness.</p></li>
         <li><time datetime="2026-07">Jul 2026</time><p><a href="https://aclanthology.org/2026.acl-long.1638/" target="_blank" rel="noopener noreferrer">SMART</a> at <strong>ACL 2026</strong> — evaluating mathematical reasoning through cognitive processes.</p></li>
-        <li><time datetime="2025-11">Nov 2025</time><p><a href="https://dl.acm.org/doi/abs/10.1145/3746027.3755205" target="_blank" rel="noopener noreferrer">PAUSE</a> was recognized as an <strong>Outstanding Paper</strong> in the Content Theme at ACM Multimedia 2025. <a href="https://english.bnu.edu.cn/newsevents/latestnews/2690686fa5924418b75c41fd322a8264.htm" target="_blank" rel="noopener noreferrer">Announcement <span aria-hidden="true">↗</span></a></p></li>
+        <li><time datetime="2025-11">Nov 2025</time><p><a href="https://dl.acm.org/doi/abs/10.1145/3746027.3755205" target="_blank" rel="noopener noreferrer">PAUSE</a> was recognized as an <strong>Outstanding Paper</strong> in the Content Theme at ACM Multimedia 2025. <a href="https://english.bnu.edu.cn/newsevents/latestnews/2690686fa5924418b75c41fd322a8264.htm" target="_blank" rel="noopener noreferrer">Announcement <svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-external"/></svg></a></p></li>
       </ul>
     </section>
 
     <section id="publications" class="content-section" aria-labelledby="publications-title">
-      <div class="section-heading"><h2 id="publications-title">Selected publications</h2><a class="section-aside" href="https://aclanthology.org/people/yujie-hou/" target="_blank" rel="noopener noreferrer">ACL Anthology <span aria-hidden="true">↗</span></a></div>
+      <div class="section-heading"><h2 id="publications-title">Selected publications</h2><a class="section-aside" href="https://aclanthology.org/people/yujie-hou/" target="_blank" rel="noopener noreferrer">ACL Anthology<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-external"/></svg></a></div>
       <article class="paper" aria-labelledby="eda-title">
+        <header class="paper-heading">
+          <div class="venue-line"><span>EMNLP 2026</span><span class="oral-badge">Oral</span></div>
+          <h3 id="eda-title"><a href="https://aclanthology.org/2026.emnlp-main.392/" target="_blank" rel="noopener noreferrer">Learning How to Align: Elastic Domain Adaptation for Improving Reasoning Robustness of Large Language Models</a></h3>
+        </header>
         <figure class="paper-figure">
           <a href="assets/papers/eda-figure-3.png" target="_blank" rel="noopener noreferrer" aria-label="View the full-size original EDA figure">
             <img src="assets/papers/eda-figure-3.png" width="1601" height="701" alt="Figure 3 from the EDA paper: Adaptive Layer Selection and the Elastic Shift Module for domain alignment." loading="lazy" decoding="async">
@@ -72,18 +101,16 @@
           <figcaption>Figure 3 · <a href="assets/papers/eda-figure-3.png" target="_blank" rel="noopener noreferrer">View full size <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
         <div class="paper-body">
-          <div class="venue-line"><span>EMNLP 2026</span><span class="oral-badge">Oral</span></div>
-          <h3 id="eda-title"><a href="https://aclanthology.org/2026.emnlp-main.392/" target="_blank" rel="noopener noreferrer">Learning How to Align: Elastic Domain Adaptation for Improving Reasoning Robustness of Large Language Models</a></h3>
           <p class="authors"><strong>Yujie Hou</strong>, Mei Wang, Yaoyao Zhong, Guozhang Li, Qiannan Zhu, and Hua Huang</p>
           <p class="paper-summary">Adaptive layer selection and perturbation-specific alignment for more robust reasoning under question variations.</p>
           <div class="paper-links">
-            <a href="https://aclanthology.org/2026.emnlp-main.392/" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://aclanthology.org/2026.emnlp-main.392.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/sapphireh/EDA" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+            <a href="https://aclanthology.org/2026.emnlp-main.392/" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-document"/></svg>Paper</a>
+            <a href="https://aclanthology.org/2026.emnlp-main.392.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-download"/></svg>PDF</a>
+            <a href="https://github.com/sapphireh/EDA" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-code"/></svg>Code</a>
           </div>
           <div class="paper-details">
-            <details><summary>Research summary</summary><p>EDA treats reasoning under question perturbations as an unsupervised domain adaptation problem. Adaptive Layer Selection identifies layers for alignment, while the Elastic Shift Module adjusts representations for different perturbation types. The study evaluates six language models across 15 perturbation types.</p></details>
-            <details class="citation"><summary>BibTeX</summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy EDA BibTeX citation">Copy citation</button><pre><code>@inproceedings{hou-etal-2026-learning,
+            <details><summary>Research summary<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><p>EDA treats reasoning under question perturbations as an unsupervised domain adaptation problem. Adaptive Layer Selection identifies layers for alignment, while the Elastic Shift Module adjusts representations for different perturbation types. The study evaluates six language models across 15 perturbation types.</p></details>
+            <details class="citation"><summary>BibTeX<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy EDA BibTeX citation">Copy citation</button><pre><code>@inproceedings{hou-etal-2026-learning,
   title = {Learning How to Align: Elastic Domain Adaptation for Improving Reasoning Robustness of Large Language Models},
   author = {Hou, Yujie and Wang, Mei and Zhong, Yaoyao and Li, Guozhang and Zhu, Qiannan and Huang, Hua},
   booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
@@ -98,6 +125,10 @@
         </div>
       </article>
       <article class="paper" aria-labelledby="smart-title">
+        <header class="paper-heading">
+          <div class="venue-line"><span>ACL 2026</span><span class="venue-note">Long paper</span></div>
+          <h3 id="smart-title"><a href="https://aclanthology.org/2026.acl-long.1638/" target="_blank" rel="noopener noreferrer">SMART: Evaluating LLMs’ Mathematical Reasoning via a Human Cognitive Process-Inspired Benchmark</a></h3>
+        </header>
         <figure class="paper-figure">
           <a href="assets/papers/smart-figure-2.png" target="_blank" rel="noopener noreferrer" aria-label="View the full-size original SMART figure">
             <img src="assets/papers/smart-figure-2.png" width="1601" height="634" alt="Figure 2 from the SMART paper: data collection, curation and quality control, and four evaluation tasks." loading="lazy" decoding="async">
@@ -105,18 +136,16 @@
           <figcaption>Figure 2 · <a href="assets/papers/smart-figure-2.png" target="_blank" rel="noopener noreferrer">View full size <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
         <div class="paper-body">
-          <div class="venue-line"><span>ACL 2026</span><span class="venue-note">Long paper</span></div>
-          <h3 id="smart-title"><a href="https://aclanthology.org/2026.acl-long.1638/" target="_blank" rel="noopener noreferrer">SMART: Evaluating LLMs’ Mathematical Reasoning via a Human Cognitive Process-Inspired Benchmark</a></h3>
           <p class="authors"><strong>Yujie Hou</strong>, Mei Wang, Yaoyao Zhong, Ting Zhang, Xuetao Ma, and Hua Huang</p>
           <p class="paper-summary">A process-oriented benchmark that separates understanding, reasoning, computation, and reflection.</p>
           <div class="paper-links">
-            <a href="https://aclanthology.org/2026.acl-long.1638/" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://aclanthology.org/2026.acl-long.1638.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
-            <a href="https://huggingface.co/datasets/ewdfd/SMART" target="_blank" rel="noopener noreferrer">Hugging Face <span aria-hidden="true">↗</span></a>
+            <a href="https://aclanthology.org/2026.acl-long.1638/" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-document"/></svg>Paper</a>
+            <a href="https://aclanthology.org/2026.acl-long.1638.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-download"/></svg>PDF</a>
+            <a href="https://huggingface.co/datasets/ewdfd/SMART" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-data"/></svg>Hugging Face</a>
           </div>
           <div class="paper-details">
-            <details><summary>Research summary</summary><p>Inspired by Pólya’s problem-solving theory, SMART evaluates semantic understanding, mathematical reasoning, arithmetic computation, and reflection and refinement separately. Evaluations of 22 language models reveal uneven capabilities across these dimensions. The All-Pass Score summarizes performance across the full problem-solving process.</p></details>
-            <details class="citation"><summary>BibTeX</summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy SMART BibTeX citation">Copy citation</button><pre><code>@inproceedings{hou-etal-2026-smart,
+            <details><summary>Research summary<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><p>Inspired by Pólya’s problem-solving theory, SMART evaluates semantic understanding, mathematical reasoning, arithmetic computation, and reflection and refinement separately. Evaluations of 22 language models reveal uneven capabilities across these dimensions. The All-Pass Score summarizes performance across the full problem-solving process.</p></details>
+            <details class="citation"><summary>BibTeX<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy SMART BibTeX citation">Copy citation</button><pre><code>@inproceedings{hou-etal-2026-smart,
   title = {SMART: Evaluating LLMs' Mathematical Reasoning via a Human Cognitive Process-Inspired Benchmark},
   author = {Hou, Yujie and Wang, Mei and Zhong, Yaoyao and Zhang, Ting and Ma, Xuetao and Huang, Hua},
   booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
@@ -132,6 +161,10 @@
         </div>
       </article>
       <article class="paper" aria-labelledby="pause-title">
+        <header class="paper-heading">
+          <div class="venue-line"><span>ACM Multimedia 2025</span><span class="award-badge">Outstanding Paper</span></div>
+          <h3 id="pause-title"><a href="https://dl.acm.org/doi/abs/10.1145/3746027.3755205" target="_blank" rel="noopener noreferrer">Robust Multi-view Clustering via Pseudo Label Guided Universum Learning</a></h3>
+        </header>
         <figure class="paper-figure">
           <a href="assets/papers/pause-framework.png" target="_blank" rel="noopener noreferrer" aria-label="View the full-size original PAUSE figure">
             <img src="assets/papers/pause-framework.png" width="2361" height="1364" alt="Original PAUSE framework, panel (a): pseudo-label-guided universum generation and contrastive learning." loading="lazy" decoding="async">
@@ -139,18 +172,16 @@
           <figcaption>Framework (a) · <a href="assets/papers/pause-framework.png" target="_blank" rel="noopener noreferrer">View full size <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
         <div class="paper-body">
-          <div class="venue-line"><span>ACM Multimedia 2025</span><span class="award-badge">Outstanding Paper</span></div>
-          <h3 id="pause-title"><a href="https://dl.acm.org/doi/abs/10.1145/3746027.3755205" target="_blank" rel="noopener noreferrer">Robust Multi-view Clustering via Pseudo Label Guided Universum Learning</a></h3>
           <p class="authors">Zhenxi Wang, Zongyao Yin, <strong>Yujie Hou</strong>, and Xianchuan Yu</p>
           <p class="paper-summary">Pseudo-label-guided universum learning to reduce false negatives and improve multi-view clustering.</p>
           <div class="paper-links">
-            <a href="https://dl.acm.org/doi/abs/10.1145/3746027.3755205" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/xixi-555/PAUSE_main_code" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
-            <a href="https://english.bnu.edu.cn/newsevents/latestnews/2690686fa5924418b75c41fd322a8264.htm" target="_blank" rel="noopener noreferrer">Award <span aria-hidden="true">↗</span></a>
+            <a href="https://dl.acm.org/doi/abs/10.1145/3746027.3755205" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-document"/></svg>Paper</a>
+            <a href="https://github.com/xixi-555/PAUSE_main_code" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-code"/></svg>Code</a>
+            <a href="https://english.bnu.edu.cn/newsevents/latestnews/2690686fa5924418b75c41fd322a8264.htm" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-external"/></svg>Award</a>
           </div>
           <div class="paper-details">
-            <details><summary>Research summary</summary><p>PAUSE first learns pseudo labels through dual contrastive learning, then uses them to mix samples with out-of-class centroids. These universum samples help separate clusters while preserving cohesion within each class. The paper received Outstanding Paper recognition in the Content Theme at ACM Multimedia 2025.</p></details>
-            <details class="citation"><summary>BibTeX</summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy PAUSE BibTeX citation">Copy citation</button><pre><code>@inproceedings{wang-etal-2025-pause,
+            <details><summary>Research summary<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><p>PAUSE first learns pseudo labels through dual contrastive learning, then uses them to mix samples with out-of-class centroids. These universum samples help separate clusters while preserving cohesion within each class. The paper received Outstanding Paper recognition in the Content Theme at ACM Multimedia 2025.</p></details>
+            <details class="citation"><summary>BibTeX<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy PAUSE BibTeX citation">Copy citation</button><pre><code>@inproceedings{wang-etal-2025-pause,
   title = {Robust Multi-view Clustering via Pseudo Label Guided Universum Learning},
   author = {Wang, Zhenxi and Yin, Zongyao and Hou, Yujie and Yu, Xianchuan},
   booktitle = {Proceedings of the 33rd ACM International Conference on Multimedia},
@@ -166,6 +197,10 @@
         </div>
       </article>
       <article class="paper" aria-labelledby="mbe-title">
+        <header class="paper-heading">
+          <div class="venue-line"><span>ACCV 2022</span><span class="venue-note">Computer vision</span></div>
+          <h3 id="mbe-title"><a href="https://openaccess.thecvf.com/content/ACCV2022/html/Hou_Multi-Branch_Network_with_Ensemble_Learning_for_Text_Removal_in_the_ACCV_2022_paper.html" target="_blank" rel="noopener noreferrer">Multi-Branch Network with Ensemble Learning for Text Removal in the Wild</a></h3>
+        </header>
         <figure class="paper-figure">
           <a href="assets/papers/mbe-figure-3.png" target="_blank" rel="noopener noreferrer" aria-label="View the full-size original MBE figure">
             <img src="assets/papers/mbe-figure-3.png" width="1601" height="917" alt="Figure 3 from the MBE paper: the main branch, two sub-branches, and ensemble fusion for text removal." loading="lazy" decoding="async">
@@ -173,18 +208,16 @@
           <figcaption>Figure 3 · <a href="assets/papers/mbe-figure-3.png" target="_blank" rel="noopener noreferrer">View full size <span aria-hidden="true">↗</span></a></figcaption>
         </figure>
         <div class="paper-body">
-          <div class="venue-line"><span>ACCV 2022</span><span class="venue-note">Computer vision</span></div>
-          <h3 id="mbe-title"><a href="https://openaccess.thecvf.com/content/ACCV2022/html/Hou_Multi-Branch_Network_with_Ensemble_Learning_for_Text_Removal_in_the_ACCV_2022_paper.html" target="_blank" rel="noopener noreferrer">Multi-Branch Network with Ensemble Learning for Text Removal in the Wild</a></h3>
           <p class="authors"><strong>Yujie Hou</strong>, Jiwei Chen, and Zengfu Wang</p>
           <p class="paper-summary">Complementary text-removal branches and ensemble fusion to erase scene text while preserving background details.</p>
           <div class="paper-links">
-            <a href="https://openaccess.thecvf.com/content/ACCV2022/html/Hou_Multi-Branch_Network_with_Ensemble_Learning_for_Text_Removal_in_the_ACCV_2022_paper.html" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://openaccess.thecvf.com/content/ACCV2022/papers/Hou_Multi-Branch_Network_with_Ensemble_Learning_for_Text_Removal_in_the_ACCV_2022_paper.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/sapphireh/MBE_Multi-Branch-Network-with-Ensemble-Learning-for-Text-Removal-in-the-Wild" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+            <a href="https://openaccess.thecvf.com/content/ACCV2022/html/Hou_Multi-Branch_Network_with_Ensemble_Learning_for_Text_Removal_in_the_ACCV_2022_paper.html" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-document"/></svg>Paper</a>
+            <a href="https://openaccess.thecvf.com/content/ACCV2022/papers/Hou_Multi-Branch_Network_with_Ensemble_Learning_for_Text_Removal_in_the_ACCV_2022_paper.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-download"/></svg>PDF</a>
+            <a href="https://github.com/sapphireh/MBE_Multi-Branch-Network-with-Ensemble-Learning-for-Text-Removal-in-the-Wild" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-code"/></svg>Code</a>
           </div>
           <div class="paper-details">
-            <details><summary>Research summary</summary><p>MBE combines a main branch for high-resolution background texture with two sub-branches for multi-scale semantic features. Feature-level and image-level fusion integrate their complementary outputs, while patch attention helps localize text regions.</p></details>
-            <details class="citation"><summary>BibTeX</summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy MBE BibTeX citation">Copy citation</button><pre><code>@inproceedings{Hou_2022_ACCV,
+            <details><summary>Research summary<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><p>MBE combines a main branch for high-resolution background texture with two sub-branches for multi-scale semantic features. Feature-level and image-level fusion integrate their complementary outputs, while patch attention helps localize text regions.</p></details>
+            <details class="citation"><summary>BibTeX<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy MBE BibTeX citation">Copy citation</button><pre><code>@inproceedings{Hou_2022_ACCV,
   title = {Multi-Branch Network with Ensemble Learning for Text Removal in the Wild},
   author = {Hou, Yujie and Chen, Jiwei and Wang, Zengfu},
   booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
@@ -197,6 +230,10 @@
         </div>
       </article>
       <article class="paper" aria-labelledby="hope-title">
+        <header class="paper-heading">
+          <div class="venue-line"><span>Frontiers in Genetics 2021</span><span class="venue-note">Journal article</span></div>
+          <h3 id="hope-title"><a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.608512/full" target="_blank" rel="noopener noreferrer">Hierarchical Microbial Functions Prediction by Graph Aggregated Embedding</a></h3>
+        </header>
         <figure class="paper-figure">
           <a href="assets/papers/hope-figure-1.webp" target="_blank" rel="noopener noreferrer" aria-label="View the full-size original HOPE figure">
             <img src="assets/papers/hope-figure-1.webp" width="2008" height="2105" alt="Figure 1 from the HOPE paper: microbial network construction, graph embedding, and function prediction from sequence reads." loading="lazy" decoding="async">
@@ -204,18 +241,16 @@
           <figcaption>Figure 1 · <a href="assets/papers/hope-figure-1.webp" target="_blank" rel="noopener noreferrer">View full size <span aria-hidden="true">↗</span></a><br><a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.608512/full" target="_blank" rel="noopener noreferrer">Hou et al., 2021</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></figcaption>
         </figure>
         <div class="paper-body">
-          <div class="venue-line"><span>Frontiers in Genetics 2021</span><span class="venue-note">Journal article</span></div>
-          <h3 id="hope-title"><a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.608512/full" target="_blank" rel="noopener noreferrer">Hierarchical Microbial Functions Prediction by Graph Aggregated Embedding</a></h3>
           <p class="authors"><strong>Yujie Hou</strong><sup>†</sup>, Xiong Zhang<sup>†</sup>, Qinyan Zhou<sup>†</sup>, Wenxing Hong, and Ying Wang<br>† Equal contribution</p>
           <p class="paper-summary">Graph embeddings of microbial co-occurrence networks and sequence features for hierarchical function prediction.</p>
           <div class="paper-links">
-            <a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.608512/full" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.608512/pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/adrift00/HOPE" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+            <a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.608512/full" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-document"/></svg>Paper</a>
+            <a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2020.608512/pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-download"/></svg>PDF</a>
+            <a href="https://github.com/adrift00/HOPE" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-code"/></svg>Code</a>
           </div>
           <div class="paper-details">
-            <details><summary>Research summary</summary><p>HOPE combines 16S rRNA sequence features with microbial co-occurrence network structure to predict KEGG Orthology functions. Hierarchical multitask learning handles imbalanced function labels. The study evaluates the framework on abalone, human, and shrimp gut microbial datasets.</p></details>
-            <details class="citation"><summary>BibTeX</summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy HOPE BibTeX citation">Copy citation</button><pre><code>@article{hou-etal-2021-hope,
+            <details><summary>Research summary<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><p>HOPE combines 16S rRNA sequence features with microbial co-occurrence network structure to predict KEGG Orthology functions. Hierarchical multitask learning handles imbalanced function labels. The study evaluates the framework on abalone, human, and shrimp gut microbial datasets.</p></details>
+            <details class="citation"><summary>BibTeX<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy HOPE BibTeX citation">Copy citation</button><pre><code>@article{hou-etal-2021-hope,
   title = {Hierarchical Microbial Functions Prediction by Graph Aggregated Embedding},
   author = {Hou, Yujie and Zhang, Xiong and Zhou, Qinyan and Hong, Wenxing and Wang, Ying},
   journal = {Frontiers in Genetics},
@@ -232,7 +267,7 @@
     </section>
 
     <section id="background" class="content-section" aria-labelledby="background-title">
-      <div class="section-heading"><h2 id="background-title">Education &amp; experience</h2><a href="cv.html" class="section-aside">View CV <span aria-hidden="true">↗</span></a></div>
+      <div class="section-heading"><h2 id="background-title">Education &amp; experience</h2><a href="cv.html" class="section-aside">View CV<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-external"/></svg></a></div>
       <ol class="timeline">
         <li class="current"><span class="timeline-date">2024 — Present</span><div><h3>Beijing Normal University</h3><p>Ph.D. in Computer Science <span class="inline-note">· In progress</span></p></div></li>
         <li><span class="timeline-date">2023 — 2024</span><div><h3>Qiyuan National Laboratory</h3><p>Algorithm Engineer</p></div></li>
@@ -252,7 +287,7 @@
     </section>
 
     <section id="projects" class="content-section" aria-labelledby="projects-title">
-      <div class="section-heading"><h2 id="projects-title">Research repositories</h2><a class="section-aside" href="https://github.com/sapphireh?tab=repositories" target="_blank" rel="noopener noreferrer">On GitHub <span aria-hidden="true">↗</span></a></div>
+      <div class="section-heading"><h2 id="projects-title">Research repositories</h2><a class="section-aside" href="https://github.com/sapphireh?tab=repositories" target="_blank" rel="noopener noreferrer">On GitHub<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-external"/></svg></a></div>
       <div class="projects-grid">
         <article class="project"><div class="project-heading"><span class="project-index">01</span><h3><a href="https://github.com/sapphireh/EDA" target="_blank" rel="noopener noreferrer">EDA <span aria-hidden="true">↗</span></a></h3></div><p>Training and evaluation code for Elastic Domain Adaptation, including adaptive layer selection and elastic shifts for Llama 3.1-8B-Instruct.</p><div class="project-tags"><span>Python</span><span>QLoRA</span><span>Robustness</span></div></article>
         <article class="project"><div class="project-heading"><span class="project-index">02</span><h3><a href="https://huggingface.co/datasets/ewdfd/SMART" target="_blank" rel="noopener noreferrer">SMART <span aria-hidden="true">↗</span></a></h3></div><p>A dataset for multi-dimensional evaluation of mathematical problem solving in large language models, available on Hugging Face.</p><div class="project-tags"><span>Benchmark</span><span>Mathematics</span><span>Evaluation</span></div></article>

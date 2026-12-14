@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#2f6452"/><text x="32" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="31" fill="white">Yh</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#eff5ff"/>
+  <path fill="#394fc3" d="M16 17h10L14 47H4z"/>
+  <path fill="#6482da" d="M33 17h10L31 47H21z"/>
+  <path fill="#8cace8" d="M50 17h10L48 47H38z"/>
+</svg>
