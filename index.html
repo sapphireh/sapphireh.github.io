@@ -81,6 +81,7 @@
     <section class="content-section news-section" aria-labelledby="news-title">
       <div class="section-heading"><h2 id="news-title">News</h2><span class="section-aside">Recent research</span></div>
       <ul class="news-list">
+        <li><time datetime="2026-12-17">Dec 2026</time><p><a href="https://openreview.net/forum?id=KPtLLFIZcs" target="_blank" rel="noopener noreferrer">RubricRL</a> was accepted to <strong>ICLR 2027</strong>.</p></li>
         <li><time datetime="2026-10">Oct 2026</time><p><a href="https://aclanthology.org/2026.emnlp-main.392/" target="_blank" rel="noopener noreferrer">EDA</a> at <strong>EMNLP 2026</strong> — an oral presentation on improving LLM reasoning robustness.</p></li>
         <li><time datetime="2026-07">Jul 2026</time><p><a href="https://aclanthology.org/2026.acl-long.1638/" target="_blank" rel="noopener noreferrer">SMART</a> at <strong>ACL 2026</strong> — evaluating mathematical reasoning through cognitive processes.</p></li>
         <li><time datetime="2025-11">Nov 2025</time><p><a href="https://dl.acm.org/doi/abs/10.1145/3746027.3755205" target="_blank" rel="noopener noreferrer">PAUSE</a> was recognized as an <strong>Outstanding Paper</strong> in the Content Theme at ACM Multimedia 2025. <a href="https://english.bnu.edu.cn/newsevents/latestnews/2690686fa5924418b75c41fd322a8264.htm" target="_blank" rel="noopener noreferrer">Announcement <svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-external"/></svg></a></p></li>
@@ -89,6 +90,37 @@
 
     <section id="publications" class="content-section" aria-labelledby="publications-title">
       <div class="section-heading"><h2 id="publications-title">Selected publications</h2><a class="section-aside" href="https://aclanthology.org/people/yujie-hou/" target="_blank" rel="noopener noreferrer">ACL Anthology<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-external"/></svg></a></div>
+      <article class="paper" id="rubricrl" aria-labelledby="rubricrl-title">
+        <header class="paper-heading">
+          <div class="venue-line"><span>ICLR 2027</span><span class="venue-note">Accepted</span></div>
+          <h3 id="rubricrl-title"><a href="https://openreview.net/forum?id=KPtLLFIZcs" target="_blank" rel="noopener noreferrer">RubricRL: Rubric-Aware Reinforcement Learning for LLM Evaluation</a></h3>
+        </header>
+        <figure class="paper-figure">
+          <a href="assets/papers/rubricrl-figure-2.png" target="_blank" rel="noopener noreferrer" aria-label="View the full-size original RubricRL figure">
+            <img src="assets/papers/rubricrl-figure-2.png" width="1608" height="724" alt="Figure 2 from RubricRL. Training alternates between optimizing the judge and optimizing the rubrics it uses." loading="lazy" decoding="async">
+          </a>
+          <figcaption>Figure 2 · <a href="assets/papers/rubricrl-figure-2.png" target="_blank" rel="noopener noreferrer">View full size <span aria-hidden="true">↗</span></a><br><a href="https://openreview.net/pdf?id=KPtLLFIZcs#page=3" target="_blank" rel="noopener noreferrer">Hou et al., 2027</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></figcaption>
+        </figure>
+        <div class="paper-body">
+          <p class="authors"><strong>Yujie Hou</strong>, Mei Wang, Yaoyao Zhong, Yuhang Su, and Hua Huang</p>
+          <p class="paper-summary">RubricRL trains a single model to generate a rubric for each example and score the response against it.</p>
+          <div class="paper-links">
+            <a href="https://openreview.net/forum?id=KPtLLFIZcs" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-document"/></svg>Paper</a>
+            <a href="https://openreview.net/pdf?id=KPtLLFIZcs" target="_blank" rel="noopener noreferrer"><svg class="icon" width="15" height="15" aria-hidden="true"><use href="#icon-download"/></svg>PDF</a>
+          </div>
+          <div class="paper-details">
+            <details><summary>Research summary<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><p>Given a prompt and a response, RubricRL turns general evaluation guidelines into specific scoring criteria. Reinforcement learning alternates between training the model to apply those criteria and using its scoring performance to improve the criteria themselves. Two rewards measure how closely the model matches human scores and the score gaps between pairs of responses.</p></details>
+            <details class="citation"><summary>BibTeX<svg class="icon" width="14" height="14" aria-hidden="true"><use href="#icon-chevron"/></svg></summary><div class="citation-content"><button type="button" class="copy-citation" aria-label="Copy RubricRL BibTeX citation">Copy citation</button><pre><code>@inproceedings{hou2027rubricrl,
+  title = {{RubricRL}: Rubric-Aware Reinforcement Learning for {LLM} Evaluation},
+  author = {Hou, Yujie and Wang, Mei and Zhong, Yaoyao and Su, Yuhang and Huang, Hua},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year = {2027},
+  note = {Accepted},
+  url = {https://openreview.net/forum?id=KPtLLFIZcs}
+}</code></pre></div></details>
+          </div>
+        </div>
+      </article>
       <article class="paper" aria-labelledby="eda-title">
         <header class="paper-heading">
           <div class="venue-line"><span>EMNLP 2026</span><span class="oral-badge">Oral</span></div>

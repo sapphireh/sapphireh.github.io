@@ -1,6 +1,6 @@
 # Content provenance
 
-Content last updated on **2026-11-04**.
+Content last updated on **2026-12-17**.
 
 ## Confirmed by the owner in this conversation
 
@@ -26,6 +26,7 @@ The four personal honors and their years were supplied by the owner. The owner a
 
 ## Publications and repository descriptions
 
+- [RubricRL on OpenReview](https://openreview.net/forum?id=KPtLLFIZcs) lists the title, author order, abstract and CC BY 4.0 license for submission 25235. The program chairs recorded their acceptance decision on 17 December 2026. The BibTeX entry uses the public author list and the ICLR 2027 conference year because the export still listed an anonymous submission at the time of the update.
 - EDA title, author order, venue, year, pages, and method: https://aclanthology.org/2026.emnlp-main.392/
 - EDA oral designation and implementation scope: https://github.com/sapphireh/EDA/blob/main/README.md
 - SMART title, author order, venue, year, pages, DOI, and method: https://aclanthology.org/2026.acl-long.1638/
@@ -42,14 +43,15 @@ The four personal honors and their years were supplied by the owner. The owner a
 - HOPE code, linked directly by the original article: https://github.com/adrift00/HOPE. Public repository access was verified.
 - Author page: https://aclanthology.org/people/yujie-hou/
 
-News uses publication months, not guessed acceptance dates; the November 2025 PAUSE award item uses the date of the university announcement. Paper descriptions are concise paraphrases. The SMART resource link points to the Hugging Face dataset selected by the owner. Forked repositories are not presented as the owner's original research.
+News uses the December 2026 decision date for RubricRL, the publication months for EDA and SMART, and the date of the university announcement for the November 2025 PAUSE award. Paper descriptions are concise paraphrases. The SMART resource link points to the Hugging Face dataset selected by the owner. Forked repositories are not presented as the owner's original research.
 
 ## Original publication figures
 
-All five publication thumbnails reproduce original research figures. They are not AI-generated or redrawn. Clicking a thumbnail opens its full-size local image. The PDF figures retain the full diagram and labels; only surrounding page text and captions were excluded.
+All six publication thumbnails reproduce original research figures. Clicking a thumbnail opens its full-size local image. The PDF figures retain the full diagram and labels. Only surrounding page text and captions were excluded.
 
 | Local asset | Original source | Selection |
 | --- | --- | --- |
+| `assets/papers/rubricrl-figure-2.png` | [RubricRL paper PDF](https://openreview.net/pdf?id=KPtLLFIZcs#page=3) | Figure 2, PDF page 3 of the November manuscript. The figure shows alternating judge and rubric optimization. Rendered at 288 dpi from PDF coordinates (105, 386, 507, 567), measured in points from the top left. Hou et al., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
 | `assets/papers/eda-figure-3.png` | [EDA paper PDF](https://aclanthology.org/2026.emnlp-main.392.pdf#page=5) | Figure 3; PDF page 5, printed page 8999; complete method overview. |
 | `assets/papers/smart-figure-2.png` | [SMART paper PDF](https://aclanthology.org/2026.acl-long.1638.pdf#page=3) | Figure 2; PDF page 3, printed page 35428; benchmark construction and evaluation. |
 | `assets/papers/pause-framework.png` | [Authors' original framework asset](https://github.com/xixi-555/PAUSE_main_code/blob/master/assets/PAUSE_FRAME(a).png) | Framework panel (a), copied without modification from the official code repository. Matched visually against the complete framework reproduced in the [BNU announcement](https://english.bnu.edu.cn/newsevents/latestnews/2690686fa5924418b75c41fd322a8264.htm). |
